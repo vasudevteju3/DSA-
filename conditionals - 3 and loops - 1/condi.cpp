@@ -54,9 +54,9 @@ int main(){
 // if(x++ || y++) cout<<x<<endl<<y;
 // else cout<<"teju";
 
-// int z = 0;
+// int x = 0;
 // if(x++) cout<<"teju";
-// else cout<<"hello";
+// else cout<<x;
 
 // ternary operator....
  
@@ -101,6 +101,80 @@ int main(){
 //     default: cout<<"invalid day";
 // }
 
+// loops
+
+// for loop
+
+// print good morning 10 times..
+
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+// cout<<"good morning\n";
+
+// for(int i = 1;i<=10;i++){
+//     cout<<"good morning"<<endl;
+// }
+// for(int i = 1;i<=3;i++){
+//     cout<<"good morning"<<endl;
+// }
+
+// int n;
+// cout<<"enter your number: ";
+// cin>>n;
+// for(int i = 1;i<=n;i++){
+//     cout<<"good morning"<<endl;
+// }
+
+// for(int i = 1;i>=0;i++){
+//     cout<<"good morning"<<endl;
+// } // infinite loop.
+
+// for(int i = 0;i<=3;i++){
+//     cout<<"good morning"<<endl;
+// }
+
+// for(int i = -2;i<=3;i++){
+//     cout<<"good morning"<<endl;
+// }
+
+// 6 iterations..
+
+// how many times will this loop run.. [a<=b]
+
+// int a,b;
+// cin>>a>>b;
+// for(int i = a; i<=b;i++){
+//     cout<<"teju"<<endl;
+// }  
+
+// b - a + 1 times loop runs.
+
+// q => print numbers from 1 to 100.
+
+// for(int i = 1; i<=100 ; i++){
+//     cout<<i<<" ";
+// }
+
+// q=> print all even numbers from 1 to 100.
+
+// for(int i = 1; i<=100 ; i++){
+//     if(i % 2 == 0 ) cout<<i<< " ";
+// }
+
+// q =>  print all odd numbers divisible by 3 from 1 to 100.
+
+for(int i = 1; i<=100; i++){
+    if(i % 2 != 0){
+        if(i % 3 == 0) cout<<i<<" ";
+    }
+}
 
 }
 
