@@ -13,7 +13,7 @@ int main(){
 //     cout<<i*2<<" ";
 // }
 
-// other methods for odd from 1-100 andalso divisible by 3
+// other methods for odd from 1-100 and also divisible by 3
 
 // for(int i = 1;i<=100;i+=2){
 //     if(i % 3 == 0) cout<<i<<" ";
